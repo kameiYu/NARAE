@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>福知山イングリッシュ - 詳細</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <img src="NARAEロゴ.jpg" alt="NARAE ロゴ">
+        </div>
+    </header>
+
+    <section class="hero">
+        <div class="container">
+            <h2>福知山イングリッシュ</h2>
+            <p>英語のレッスン</p>
+            <div style="width:100%; max-width:900px; margin:20px auto 0;">
+                <input type="file" id="imageUpload" accept="image/*" style="display:block; margin-bottom:10px; padding:10px; border:1px solid #ccc; border-radius:8px; width:100%; box-sizing:border-box;">
+                <div id="preview" class="detail-image"></div>
+            </div>
+        </div>
+    </section>
+
+    <section class="club-section">
+        <div class="container detail-box">
+            <h2>詳細情報</h2>
+            <p>福知山市の英語教室です。会話・文法・英検対策まで、楽しく学べる授業を行います。</p>
+            <ul>
+                <li>ジャンル: 英語</li>
+                <li>所在地: 福知山市</li>
+                <li>対象: 小学生〜中学生</li>
+                <li>料金: 月額7,000円〜</li>
+                <li>お問い合わせ: 0773-123-4567</li>
+            </ul>
+        </div>
+        <div class="container detail-back-wrap">
+            <a class="detail-button" href="index.html">戻る</a>
+        </div>
+    </section>
+    <footer class="site-footer">
+        <div class="contact-back-wrap">
+            <div class="policy-links">
+                <a href="https://rytk-web.github.io/rytk-homepage/">運営者情報</a>
+                <span class="policy-separator">/</span>
+                <a href="privacy.html">プライバシーポリシー</a>
+                <span class="policy-separator">/</span>
+                <a href="terms.html">利用規約</a>
+                <span class="policy-separator">/</span>
+                <a href="disclaimer.html">免責事項</a>
+            </div>
+        </div>
+    </footer>
+    <script>
+        // Image upload and storage for card sync
+        const imageUploadInput = document.getElementById('imageUpload');
+        const previewDiv = document.getElementById('preview');
+        const PAGE_NAME = 'english';
+        const IMAGE_STORAGE_KEY = 'page-image-' + PAGE_NAME;
+
+        if (imageUploadInput && previewDiv) {
+            // Load saved image on page load
+            function loadSavedImage() {
+                const savedImage = localStorage.getItem(IMAGE_STORAGE_KEY);
+                if (savedImage) {
+                    previewDiv.innerHTML = '<img src="' + savedImage + '" style="width:100%; height:auto; border-radius:10px; display:block;">';
+                }
+            }
+            loadSavedImage();
+
+            // Handle image upload
+            imageUploadInput.addEventListener('change', function(e) {
+                const file = e.target.files[0];
+                if (file) {
+                    const reader = new FileReader();
+                    reader.onload = function(event) {
+                        const imageData = event.target.result;
+                        localStorage.setItem(IMAGE_STORAGE_KEY, imageData);
+                        previewDiv.innerHTML = '<img src="' + imageData + '" style="width:100%; height:auto; border-radius:10px; display:block;">';
+                    };
+                    reader.readAsDataURL(file);
+                }
+            });
+        }
+    </script>
+</body>
+</html>

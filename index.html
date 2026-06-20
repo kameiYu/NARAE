@@ -1,0 +1,644 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title></title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <div class="container">
+            <img src="NARAEロゴ.jpg" alt="NARAE ロゴ">
+        </div>
+    </header>
+
+    <section class="intro-image-section">
+        <div class="container">
+            <img class="intro-image" src="NARAE自己紹介.jpg" alt="NARAE 自己紹介2">
+            <div class="contact-link-wrap">
+                <a class="contact-link" href="contact.html">\\お問い合わせはこちら//</a>
+            </div>
+        </div>
+    </section>
+
+    <section class="hero">
+        <div class="container">
+            <h2>地域の習い事を探そう</h2>
+
+            <div class="search-box">
+                <input type="text" placeholder="教室名・キーワードで検索">
+                <button id="searchBtn" type="button">検索</button>
+            </div>
+        </div>
+    </section>
+
+    <div class="filter-box">
+    <section class="category-section">
+        <div class="container">
+            <h2>カテゴリーを選ぶ</h2>
+
+            <div class="categories">
+                <div class="category" data-category="sports">
+                    <span class="category-title">スポーツ</span>
+                    <img class="category-image" src="NARAEカテゴリ1.jpg" alt="スポーツカテゴリ">
+                    <div class="subcategories">
+                        <label><input type="checkbox" class="subcategory-checkbox" value="サッカー"> サッカー</label>
+                        <label><input type="checkbox" class="subcategory-checkbox" value="バスケットボール"> バスケットボール</label>
+                        <label><input type="checkbox" class="subcategory-checkbox" value="テニス"> テニス</label>
+                    </div>
+                </div>
+                <div class="category" data-category="music">
+                    <span class="category-title">音楽</span>
+                    <img class="category-image" src="NARAEカテゴリ2.jpg" alt="音楽カテゴリ">
+                    <div class="subcategories">
+                        <label><input type="checkbox" class="subcategory-checkbox" value="ピアノ"> ピアノ</label>
+                        <label><input type="checkbox" class="subcategory-checkbox" value="ギター"> ギター</label>
+                        <label><input type="checkbox" class="subcategory-checkbox" value="ボーカル"> ボーカル</label>
+                    </div>
+                </div>
+                <div class="category" data-category="culture">
+                    <span class="category-title">文化</span>
+                    <img class="category-image" src="NARAEカテゴリ3.jpg" alt="文化カテゴリ">
+                    <div class="subcategories">
+                        <label><input type="checkbox" class="subcategory-checkbox" value="絵画"> 絵画</label>
+                        <label><input type="checkbox" class="subcategory-checkbox" value="茶道"> 茶道</label>
+                        <label><input type="checkbox" class="subcategory-checkbox" value="書道"> 書道</label>
+                    </div>
+                </div>
+                <div class="category" data-category="learning">
+                    <span class="category-title">学習</span>
+                    <img class="category-image" src="NARAEカテゴリ4.jpg" alt="学習カテゴリ">
+                    <div class="subcategories">
+                        <label><input type="checkbox" class="subcategory-checkbox" value="英語"> 英語</label>
+                        <label><input type="checkbox" class="subcategory-checkbox" value="算数"> 算数</label>
+                        <label><input type="checkbox" class="subcategory-checkbox" value="そろばん"> そろばん</label>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="region-section">
+        <div class="container">
+            <h2>地域を選ぶ</h2>
+            <div class="region-controls">
+                <select id="citySelect">
+                    <option value="">市を選択</option>
+                </select>
+            </div>
+            <div class="region-cities" id="cityCheckboxes"></div>
+            <div class="region-search">
+                <button id="filterBtn" type="button">検索</button>
+            </div>
+        </div>
+    </section>
+    </div>
+
+    <section class="club-section">
+        <div class="container">
+            <h2>習い事</h2>
+
+            <div class="cards">
+
+                <div class="card" data-prefecture="京都府" data-city="京都市" data-area="北区" data-categories="サッカー" data-age="小学1年生～小学6年生" data-feature="" data-search="京都フットボールアカデミー サッカー 京都市北区 小学1年生～小学6年生 詳細を見る">
+                    <div class="card-image" data-page="fc-narae" style="width:100%; height:220px; background:#f0f0f0; display:flex; align-items:center; justify-content:center; color:#999;">画像スペース</div>
+                    <div class="card-content">
+                        <h3>FC　NARASE</h3>
+                        <p>サッカー</p>
+                        <p>京都市北区</p>
+                        <p class="card-age">小学1年生～小学6年生</p>
+                        <a class="detail-button" href="fc-narae.html">詳細を見る</a>
+                    </div>
+                </div>
+
+                <div class="card" data-prefecture="京都府" data-city="宇治市" data-area="宇治" data-categories="ピアノ" data-age="子どもから大人まで" data-feature="" data-search="宇治ピアノ教室 音楽 宇治市 子どもから大人まで 詳細を見る">
+                    <div class="card-image" data-page="piano" style="width:100%; height:220px; background:#f0f0f0; display:flex; align-items:center; justify-content:center; color:#999;">画像スペース</div>
+                    <div class="card-content">
+                        <h3>ピアノ教室</h3>
+                        <p>音楽</p>
+                        <p>宇治市</p>
+                        <p class="card-age">子どもから大人まで</p>
+                        <a class="detail-button" href="piano.html">詳細を見る</a>
+                    </div>
+                </div>
+
+                <div class="card" data-prefecture="京都府" data-city="京都市" data-area="中京区" data-categories="ダンス" data-age="幼児〜小学生" data-feature="" data-search="キッズダンス京都 ダンス 京都市中京区 幼児〜小学生 詳細を見る">
+                    <div class="card-image" data-page="kids-dance" style="width:100%; height:220px; background:#f0f0f0; display:flex; align-items:center; justify-content:center; color:#999;">画像スペース</div>
+                    <div class="card-content">
+                        <h3>キッズダンス</h3>
+                        <p>ダンス</p>
+                        <p>京都市中京区</p>
+                        <p class="card-age">幼児〜小学生</p>
+                        <a class="detail-button" href="kids-dance.html">詳細を見る</a>
+                    </div>
+                </div>
+
+                <div class="card" data-prefecture="京都府" data-city="亀岡市" data-area="亀岡中央" data-categories="書道" data-age="小学生〜大人" data-feature="" data-search="亀岡書道教室 書道 亀岡市 小学生〜大人 詳細を見る">
+                    <div class="card-image" data-page="shodo" style="width:100%; height:220px; background:#f0f0f0; display:flex; align-items:center; justify-content:center; color:#999;">画像スペース</div>
+                    <div class="card-content">
+                        <h3>亀岡書道教室</h3>
+                        <p>書道</p>
+                        <p>亀岡市</p>
+                        <p class="card-age">小学生〜大人</p>
+                        <a class="detail-button" href="shodo.html">詳細を見る</a>
+                    </div>
+                </div>
+
+                <div class="card" data-prefecture="京都府" data-city="福知山市" data-area="駅前" data-categories="英語" data-age="小学生〜中学生" data-feature="" data-search="福知山イングリッシュ 英語 福知山市 小学生〜中学生 詳細を見る">
+                    <div class="card-image" data-page="english" style="width:100%; height:220px; background:#f0f0f0; display:flex; align-items:center; justify-content:center; color:#999;">画像スペース</div>
+                    <div class="card-content">
+                        <h3>福知山イングリッシュ</h3>
+                        <p>英語</p>
+                        <p>福知山市</p>
+                        <p class="card-age">小学生〜中学生</p>
+                        <a class="detail-button" href="english.html">詳細を見る</a>
+                    </div>
+                </div>
+
+                <div class="card" data-prefecture="京都府" data-city="舞鶴市" data-area="東舞鶴" data-categories="茶道" data-age="小学生〜大人" data-feature="" data-search="舞鶴茶道教室 茶道 舞鶴市 小学生〜大人 詳細を見る">
+                    <div class="card-image" data-page="sado" style="width:100%; height:220px; background:#f0f0f0; display:flex; align-items:center; justify-content:center; color:#999;">画像スペース</div>
+                    <div class="card-content">
+                        <h3>舞鶴茶道教室</h3>
+                        <p>茶道</p>
+                        <p>舞鶴市</p>
+                        <p class="card-age">小学生〜大人</p>
+                        <a class="detail-button" href="sado.html">詳細を見る</a>
+                    </div>
+                </div>
+
+                <div class="card" data-prefecture="京都府" data-city="京都市" data-area="右京区" data-categories="バレエ" data-age="年中〜小学生" data-feature="" data-search="右京バレエアカデミー バレエ 京都市右京区 年中〜小学生 詳細を見る">
+                    <div class="card-image" data-page="fc-narae" style="width:100%; height:220px; background:#f0f0f0; display:flex; align-items:center; justify-content:center; color:#999;">画像スペース</div>
+                    <div class="card-content">
+                        <h3>右京バレエアカデミー</h3>
+                        <p>バレエ</p>
+                        <p>京都市右京区</p>
+                        <p class="card-age">年中〜小学生</p>
+                        <a class="detail-button" href="fc-narae.html">詳細を見る</a>
+                    </div>
+                </div>
+
+                <div class="card" data-prefecture="京都府" data-city="宇治市" data-area="小倉" data-categories="そろばん" data-age="年長〜中学生" data-feature="" data-search="宇治そろばん教室 そろばん 宇治市小倉 年長〜中学生 詳細を見る">
+                    <div class="card-image" data-page="piano" style="width:100%; height:220px; background:#f0f0f0; display:flex; align-items:center; justify-content:center; color:#999;">画像スペース</div>
+                    <div class="card-content">
+                        <h3>宇治そろばん教室</h3>
+                        <p>そろばん</p>
+                        <p>宇治市小倉</p>
+                        <p class="card-age">年長〜中学生</p>
+                        <a class="detail-button" href="piano.html">詳細を見る</a>
+                    </div>
+                </div>
+
+                <div class="card" data-prefecture="京都府" data-city="長岡京市" data-area="神足" data-categories="体操" data-age="幼児〜小学生" data-feature="" data-search="長岡京体操クラブ 体操 長岡京市神足 幼児〜小学生 詳細を見る">
+                    <div class="card-image" data-page="kids-dance" style="width:100%; height:220px; background:#f0f0f0; display:flex; align-items:center; justify-content:center; color:#999;">画像スペース</div>
+                    <div class="card-content">
+                        <h3>長岡京体操クラブ</h3>
+                        <p>体操</p>
+                        <p>長岡京市神足</p>
+                        <p class="card-age">幼児〜小学生</p>
+                        <a class="detail-button" href="kids-dance.html">詳細を見る</a>
+                    </div>
+                </div>
+
+                <div class="card" data-prefecture="京都府" data-city="京田辺市" data-area="大住" data-categories="英会話" data-age="小学生〜大人" data-feature="" data-search="京田辺イングリッシュスクール 英会話 京田辺市大住 小学生〜大人 詳細を見る">
+                    <div class="card-image" data-page="english" style="width:100%; height:220px; background:#f0f0f0; display:flex; align-items:center; justify-content:center; color:#999;">画像スペース</div>
+                    <div class="card-content">
+                        <h3>京田辺イングリッシュスクール</h3>
+                        <p>英会話</p>
+                        <p>京田辺市大住</p>
+                        <p class="card-age">小学生〜大人</p>
+                        <a class="detail-button" href="english.html">詳細を見る</a>
+                    </div>
+                </div>
+
+                <div class="card" data-prefecture="京都府" data-city="八幡市" data-area="男山" data-categories="書道" data-age="小学生〜大人" data-feature="" data-search="八幡書道会 書道 八幡市男山 小学生〜大人 詳細を見る">
+                    <div class="card-image" data-page="shodo" style="width:100%; height:220px; background:#f0f0f0; display:flex; align-items:center; justify-content:center; color:#999;">画像スペース</div>
+                    <div class="card-content">
+                        <h3>八幡書道会</h3>
+                        <p>書道</p>
+                        <p>八幡市男山</p>
+                        <p class="card-age">小学生〜大人</p>
+                        <a class="detail-button" href="shodo.html">詳細を見る</a>
+                    </div>
+                </div>
+
+                <div class="card" data-prefecture="京都府" data-city="城陽市" data-area="寺田" data-categories="陶芸" data-age="小学生〜大人" data-feature="" data-search="城陽陶芸教室 陶芸 城陽市寺田 小学生〜大人 詳細を見る">
+                    <div class="card-image" data-page="sado" style="width:100%; height:220px; background:#f0f0f0; display:flex; align-items:center; justify-content:center; color:#999;">画像スペース</div>
+                    <div class="card-content">
+                        <h3>城陽陶芸教室</h3>
+                        <p>陶芸</p>
+                        <p>城陽市寺田</p>
+                        <p class="card-age">小学生〜大人</p>
+                        <a class="detail-button" href="sado.html">詳細を見る</a>
+                    </div>
+                </div>
+
+                <div class="card" data-prefecture="京都府" data-city="福知山市" data-area="東部" data-categories="将棋" data-age="小学生〜中学生" data-feature="" data-search="福知山将棋クラブ 将棋 福知山市東部 小学生〜中学生 詳細を見る">
+                    <div class="card-image" data-page="fc-narae" style="width:100%; height:220px; background:#f0f0f0; display:flex; align-items:center; justify-content:center; color:#999;">画像スペース</div>
+                    <div class="card-content">
+                        <h3>福知山将棋クラブ</h3>
+                        <p>将棋</p>
+                        <p>福知山市東部</p>
+                        <p class="card-age">小学生〜中学生</p>
+                        <a class="detail-button" href="fc-narae.html">詳細を見る</a>
+                    </div>
+                </div>
+
+            </div>
+            <nav class="pagination" id="pagination" aria-label="習い事カードのページネーション"></nav>
+            <p class="no-results" id="noResults">該当するチームが見つかりませんでした</p>
+        </div>
+    </section>
+
+    <footer class="site-footer">
+        <div class="contact-back-wrap">
+            <div class="policy-links">
+                <a href="https://rytk-web.github.io/rytk-homepage/">運営者情報</a>
+                <span class="policy-separator">/</span>
+                <a href="privacy.html">プライバシーポリシー</a>
+                <span class="policy-separator">/</span>
+                <a href="terms.html">利用規約</a>
+                <span class="policy-separator">/</span>
+                <a href="disclaimer.html">免責事項</a>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        const cards = Array.from(document.querySelectorAll('.card'));
+        const pagination = document.getElementById('pagination');
+        const noResults = document.getElementById('noResults');
+        const searchInput = document.querySelector('.search-box input');
+        const citySelect = document.getElementById('citySelect');
+        const lessonSection = document.querySelector('.club-section');
+        const pageSize = 12;
+        const paginationWindow = 1;
+        const state = {
+            mode: 'all',
+            textQuery: '',
+            categories: [],
+            selectedCity: '',
+            selectedAreas: [],
+            currentPage: getPageFromUrl()
+        };
+
+        document.querySelectorAll('.category').forEach(function(card) {
+            card.addEventListener('click', function() {
+                card.classList.toggle('active');
+            });
+        });
+
+        document.querySelectorAll('.subcategory-checkbox').forEach(function(checkbox) {
+            checkbox.addEventListener('click', function(event) {
+                event.stopPropagation();
+            });
+        });
+
+        function normalizeSearchText(text) {
+            return text
+                .replace(/\u3000/g, ' ')
+                .normalize('NFKC')
+                .toLowerCase()
+                .trim();
+        }
+
+        function getPageFromUrl() {
+            const url = new URL(window.location.href);
+            const page = parseInt(url.searchParams.get('page') || '1', 10);
+            return Number.isFinite(page) && page > 0 ? page : 1;
+        }
+
+        function updatePageInUrl(page, replaceHistory) {
+            const url = new URL(window.location.href);
+            url.searchParams.set('page', String(page));
+            const nextUrl = url.pathname + url.search + url.hash;
+
+            if (replaceHistory) {
+                history.replaceState({ page: page }, '', nextUrl);
+            } else {
+                history.pushState({ page: page }, '', nextUrl);
+            }
+        }
+
+        function getSelectedCategories() {
+            return Array.from(document.querySelectorAll('.subcategory-checkbox:checked')).map(function(checkbox) {
+                return checkbox.value;
+            });
+        }
+
+        function getSelectedAreas() {
+            return Array.from(document.querySelectorAll('.region-checkbox:checked')).map(function(checkbox) {
+                return checkbox.value;
+            });
+        }
+
+        function getFilterModeCards() {
+            if (state.mode === 'text') {
+                const query = normalizeSearchText(state.textQuery || '');
+                const keywords = query.split(/\s+/).filter(Boolean);
+
+                if (keywords.length === 0) {
+                    return cards.slice();
+                }
+
+                return cards.filter(function(card) {
+                    const teamName = card.querySelector('.card-content h3')?.textContent || '';
+                    const sport = card.dataset.categories || '';
+                    const city = card.dataset.city || '';
+                    const area = card.dataset.area || '';
+                    const age = card.dataset.age || '';
+                    const feature = card.dataset.feature || '';
+                    const searchSource = [teamName, sport, city, area, age, feature, card.dataset.search || ''].join(' ');
+                    const normalizedCardText = normalizeSearchText(searchSource);
+
+                    return keywords.every(function(keyword) {
+                        return normalizedCardText.includes(keyword);
+                    });
+                });
+            }
+
+            if (state.mode === 'filter') {
+                return cards.filter(function(card) {
+                    const categories = card.dataset.categories ? card.dataset.categories.split(',') : [];
+                    const city = card.dataset.city;
+                    const area = card.dataset.area;
+
+                    const categoryMatch = state.categories.length === 0 || state.categories.some(function(value) {
+                        return categories.includes(value);
+                    });
+                    const regionMatch = state.selectedAreas.length > 0 ? state.selectedAreas.includes(area) : (state.selectedCity ? city === state.selectedCity : true);
+
+                    return categoryMatch && regionMatch;
+                });
+            }
+
+            return cards.slice();
+        }
+
+        function createPageButton(label, page, isActive) {
+            const button = document.createElement('button');
+            button.type = 'button';
+            button.className = 'pagination-button' + (isActive ? ' active' : '');
+            button.textContent = label;
+            button.disabled = isActive;
+            if (isActive) {
+                button.setAttribute('aria-current', 'page');
+            }
+            button.addEventListener('click', function() {
+                goToPage(page);
+            });
+            return button;
+        }
+
+        function createArrowButton(label, page, disabled) {
+            const button = document.createElement('button');
+            button.type = 'button';
+            button.className = 'pagination-arrow';
+            button.textContent = label;
+            button.disabled = disabled;
+            button.addEventListener('click', function() {
+                if (!disabled) {
+                    goToPage(page);
+                }
+            });
+            return button;
+        }
+
+        function buildPaginationItems(totalPages, currentPage) {
+            if (totalPages <= 7) {
+                return Array.from({ length: totalPages }, function(_, index) {
+                    return index + 1;
+                });
+            }
+
+            const pages = new Set([1, totalPages]);
+
+            for (let page = currentPage - paginationWindow; page <= currentPage + paginationWindow; page += 1) {
+                if (page > 1 && page < totalPages) {
+                    pages.add(page);
+                }
+            }
+
+            return Array.from(pages).sort(function(a, b) {
+                return a - b;
+            });
+        }
+
+        function renderPagination(totalPages, currentPage, totalItems) {
+            pagination.innerHTML = '';
+
+            if (totalItems === 0 || totalPages <= 1) {
+                pagination.style.display = 'none';
+                return;
+            }
+
+            pagination.style.display = 'flex';
+
+            pagination.appendChild(createArrowButton('‹ 前へ', currentPage - 1, currentPage === 1));
+
+            const pageItems = buildPaginationItems(totalPages, currentPage);
+            let previousPage = null;
+
+            pageItems.forEach(function(page) {
+                if (previousPage !== null && page - previousPage > 1) {
+                    const ellipsis = document.createElement('span');
+                    ellipsis.className = 'pagination-ellipsis';
+                    ellipsis.textContent = '…';
+                    pagination.appendChild(ellipsis);
+                }
+
+                pagination.appendChild(createPageButton(String(page), page, page === currentPage));
+                previousPage = page;
+            });
+
+            pagination.appendChild(createArrowButton('次へ ›', currentPage + 1, currentPage === totalPages));
+        }
+
+        function renderCards({ scrollToTop = false, replaceHistory = false } = {}) {
+            const matchedCards = getFilterModeCards();
+            const totalPages = Math.max(1, Math.ceil(matchedCards.length / pageSize));
+            const currentPage = Math.min(Math.max(state.currentPage, 1), totalPages);
+
+            if (currentPage !== state.currentPage) {
+                state.currentPage = currentPage;
+                updatePageInUrl(currentPage, true);
+            } else if (replaceHistory) {
+                updatePageInUrl(currentPage, true);
+            }
+
+            const startIndex = (currentPage - 1) * pageSize;
+            const visibleCards = new Set(matchedCards.slice(startIndex, startIndex + pageSize));
+
+            cards.forEach(function(card) {
+                card.style.display = visibleCards.has(card) ? '' : 'none';
+            });
+
+            noResults.style.display = matchedCards.length === 0 ? '' : 'none';
+            renderPagination(totalPages, currentPage, matchedCards.length);
+
+            if (scrollToTop) {
+                if (lessonSection) {
+                    lessonSection.scrollIntoView({ behavior: 'smooth', block: 'start' });
+                } else {
+                    window.scrollTo({ top: 0, behavior: 'smooth' });
+                }
+            }
+        }
+
+        function goToPage(page, scrollToTop = true) {
+            state.currentPage = page;
+            updatePageInUrl(page, false);
+            renderCards({ scrollToTop: scrollToTop });
+        }
+
+        function setTextSearch() {
+            state.mode = 'text';
+            state.textQuery = searchInput.value || '';
+            state.currentPage = 1;
+            updatePageInUrl(1, false);
+            renderCards({ scrollToTop: true });
+        }
+
+        function setFilterSearch() {
+            state.mode = 'filter';
+            state.categories = getSelectedCategories();
+            state.selectedCity = citySelect.value;
+            state.selectedAreas = getSelectedAreas();
+            state.currentPage = 1;
+            updatePageInUrl(1, false);
+            renderCards({ scrollToTop: true });
+        }
+
+        document.getElementById('searchBtn').addEventListener('click', setTextSearch);
+        document.getElementById('filterBtn').addEventListener('click', setFilterSearch);
+
+        window.addEventListener('popstate', function() {
+            state.currentPage = getPageFromUrl();
+            renderCards({ scrollToTop: true });
+        });
+
+        if (!window.location.search.includes('page=')) {
+            updatePageInUrl(state.currentPage, true);
+        }
+
+        const cityMap = {
+            '京都府': [
+                '京都市','福知山市','舞鶴市','綾部市','宇治市','宮津市','亀岡市','城陽市','向日市','長岡京市','八幡市','京田辺市','京丹後市','南丹市','木津川市'
+            ]
+        };
+
+        const areaMap = {
+            '京都市': [
+                '北区','上京区','左京区','中京区','東山区','下京区','南区','右京区','伏見区','山科区','西京区'
+            ],
+            '綾部市': [
+                '綾部中央','綾部東','綾部西'
+            ],
+            '宮津市': [
+                '宮津中央','宮村','府中'
+            ],
+            '宇治市': [
+                '宇治','小倉','黄檗'
+            ],
+            '南丹市': [
+                '園部','八木','日吉','美山'
+            ],
+            '京丹後市': [
+                '峰山','大宮','網野','久美浜'
+            ],
+            '亀岡市': [
+                '亀岡中央','東部','西部'
+            ],
+            '福知山市': [
+                '駅前','東部','西部'
+            ],
+            '舞鶴市': [
+                '東舞鶴','西舞鶴'
+            ],
+            '城陽市': [
+                '城陽中央','寺田','久津川'
+            ],
+            '向日市': [
+                '向日町','物集女','寺戸'
+            ],
+            '長岡京市': [
+                '長岡京駅周辺','西山','神足'
+            ],
+            '八幡市': [
+                '八幡中央','男山','橋本'
+            ],
+            '京田辺市': [
+                '田辺','大住','松井山手'
+            ],
+            '木津川市': [
+                '木津','加茂','山城'
+            ]
+        };
+
+        function populateCitySelect() {
+            const citySelect = document.getElementById('citySelect');
+            citySelect.innerHTML = '<option value="">市を選択</option>';
+            if (cityMap['京都府']) {
+                cityMap['京都府'].forEach(function(city) {
+                    const option = document.createElement('option');
+                    option.value = city;
+                    option.textContent = city;
+                    citySelect.appendChild(option);
+                });
+                citySelect.disabled = false;
+            }
+        }
+
+        populateCitySelect();
+
+        document.getElementById('citySelect').addEventListener('change', function() {
+            const selectedCity = this.value;
+            const areaContainer = document.getElementById('cityCheckboxes');
+            areaContainer.innerHTML = '';
+
+            if (selectedCity && areaMap[selectedCity]) {
+                areaMap[selectedCity].forEach(function(area) {
+                    const label = document.createElement('label');
+                    label.className = 'region-checkbox-label';
+                    const checkbox = document.createElement('input');
+                    checkbox.type = 'checkbox';
+                    checkbox.className = 'region-checkbox';
+                    checkbox.value = area;
+                    label.appendChild(checkbox);
+                    label.appendChild(document.createTextNode(' ' + area));
+                    areaContainer.appendChild(label);
+                });
+            }
+        });
+
+        // Load images from localStorage for each card
+        document.addEventListener('DOMContentLoaded', function() {
+            state.currentPage = getPageFromUrl();
+            renderCards({ replaceHistory: !window.location.search.includes('page=') });
+
+            document.querySelectorAll('.card-image').forEach(function(cardImage) {
+                const pageName = cardImage.getAttribute('data-page');
+                if (pageName) {
+                    const storageKey = 'page-image-' + pageName;
+                    const savedImage = localStorage.getItem(storageKey);
+                    if (savedImage) {
+                        cardImage.innerHTML = '<img src="' + savedImage + '" style="width:100%; height:100%; object-fit:cover;">';
+                    }
+                }
+            });
+
+            // Listen for storage changes from detail pages
+            window.addEventListener('storage', function(event) {
+                if (event.key && event.key.startsWith('page-image-')) {
+                    const pageName = event.key.replace('page-image-', '');
+                    const cardImage = document.querySelector('[data-page="' + pageName + '"]');
+                    if (cardImage && event.newValue) {
+                        cardImage.innerHTML = '<img src="' + event.newValue + '" style="width:100%; height:100%; object-fit:cover;">';
+                    }
+                }
+            });
+        });
+    </script>
+</body>
+</html>
